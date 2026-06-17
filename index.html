@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grant Redeemer - Professional Web Developer & Builder | Huncho Vlade</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Particle Background -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Grant Redeemer</div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#ecommerce" class="nav-link">E-Commerce</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Grant Redeemer</h1>
+            <p class="subtitle">Professional Web Developer & Digital Solutions Architect</p>
+            <p class="tagline">Building Modern, Responsive, and Innovative Websites</p>
+            <div class="social-handles">
+                <p>Follow me on social media: <strong>@huncho_vlade</strong></p>
+            </div>
+            <a href="#portfolio" class="cta-button">View My Work</a>
+            <a href="#contact" class="cta-button secondary">Get Started</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Services</h2>
+            <p class="section-subtitle">Comprehensive web development and design solutions</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Website Design & Development</h3>
+                    <p>Custom, modern websites built with the latest technologies. Responsive design that works perfectly on all devices.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3>E-Commerce Solutions</h3>
+                    <p>Full-featured online stores with payment integration, inventory management, and seamless user experience.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Beautiful, intuitive interfaces designed with user experience at the core. Every pixel serves a purpose.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Animations & Interactions</h3>
+                    <p>Engaging animations and interactive elements that bring your website to life and captivate users.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Performance Optimization</h3>
+                    <p>Lightning-fast websites optimized for speed, SEO, and conversion. Every millisecond counts.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3>Security & Maintenance</h3>
+                    <p>Secure, reliable websites with ongoing maintenance and support. Peace of mind included.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <p class="section-subtitle">Showcasing modern responsive websites and digital solutions</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <h3>Modern SaaS Platform</h3>
+                    <p>Enterprise-level SaaS dashboard with real-time analytics and user management.</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <h3>Fashion E-Commerce Store</h3>
+                    <p>Stunning online store with product filters, wishlists, and secure checkout.</p>
+                    <div class="tech-stack">
+                        <span>Next.js</span>
+                        <span>Stripe</span>
+                        <span>Prisma</span>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <h3>Digital Agency Website</h3>
+                    <p>Creative portfolio with smooth animations and interactive elements.</p>
+                    <div class="tech-stack">
+                        <span>Vue.js</span>
+                        <span>Three.js</span>
+                        <span>GSAP</span>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <h3>Health & Fitness App</h3>
+                    <p>Mobile-responsive web app with workout tracking and nutrition planning.</p>
+                    <div class="tech-stack">
+                        <span>React Native</span>
+                        <span>Firebase</span>
+                        <span>Redux</span>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                    <h3>Real Estate Platform</h3>
+                    <p>Property listing platform with advanced search, maps, and virtual tours.</p>
+                    <div class="tech-stack">
+                        <span>TypeScript</span>
+                        <span>PostgreSQL</span>
+                        <span>Mapbox</span>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                    <h3>Content Management System</h3>
+                    <p>Headless CMS with powerful content creation and API integration.</p>
+                    <div class="tech-stack">
+                        <span>Next.js</span>
+                        <span>GraphQL</span>
+                        <span>AWS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-Commerce Showcase Section -->
+    <section id="ecommerce" class="ecommerce-showcase">
+        <div class="container">
+            <h2>E-Commerce Solutions</h2>
+            <p class="section-subtitle">Complete online store solutions tailored to your business</p>
+            
+            <div class="ecommerce-features">
+                <div class="feature">
+                    <div class="feature-icon">🏪</div>
+                    <h3>Product Management</h3>
+                    <p>Easy inventory management with automated stock tracking and analytics.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💳</div>
+                    <h3>Secure Payments</h3>
+                    <p>Multiple payment gateways including Stripe, PayPal, and more.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <h3>Sales Analytics</h3>
+                    <p>Real-time dashboards showing sales, traffic, and customer insights.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Shipping Integration</h3>
+                    <p>Seamless integration with major shipping providers worldwide.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Marketing Tools</h3>
+                    <p>Built-in email marketing, discounts, and promotional campaigns.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Optimized</h3>
+                    <p>100% responsive design for perfect shopping experience on any device.</p>
+                </div>
+            </div>
+
+            <div class="ecommerce-stats">
+                <div class="stat">
+                    <h4>50+</h4>
+                    <p>E-Commerce Sites Built</p>
+                </div>
+                <div class="stat">
+                    <h4>$5M+</h4>
+                    <p>Total Sales Generated</p>
+                </div>
+                <div class="stat">
+                    <h4>98%</h4>
+                    <p>Client Satisfaction Rate</p>
+                </div>
+                <div class="stat">
+                    <h4>24/7</h4>
+                    <p>Support & Maintenance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span>React</span>
+                        <span>Vue.js</span>
+                        <span>Next.js</span>
+                        <span>JavaScript</span>
+                        <span>TypeScript</span>
+                        <span>HTML/CSS</span>
+                        <span>Tailwind CSS</span>
+                        <span>GSAP</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span>Node.js</span>
+                        <span>Express</span>
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>GraphQL</span>
+                        <span>REST APIs</span>
+                        <span>WebSockets</span>
+                        <span>Microservices</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Databases & Tools</h3>
+                    <div class="skill-tags">
+                        <span>MongoDB</span>
+                        <span>PostgreSQL</span>
+                        <span>Firebase</span>
+                        <span>AWS</span>
+                        <span>Docker</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Build Your Next Project?</h2>
+            <p>Let's create something amazing together. Professional web solutions that drive results.</p>
+            <a href="#contact" class="cta-button large">Start Your Project</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Let's discuss your next project</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <span class="label">📧 Email:</span>
+                        <a href="mailto:contact@grantredeemer.com">contact@grantredeemer.com</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">💬 Social Media:</span>
+                        <p>@huncho_vlade</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">🌍 Follow Me:</span>
+                        <div class="social-links">
+                            <a href="https://github.com/hunchovlade-lang" target="_blank" class="social-link">GitHub</a>
+                            <a href="https://twitter.com/huncho_vlade" target="_blank" class="social-link">Twitter</a>
+                            <a href="https://instagram.com/huncho_vlade" target="_blank" class="social-link">Instagram</a>
+                            <a href="https://linkedin.com" target="_blank" class="social-link">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Project Title">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Grant Redeemer</h3>
+                    <p>Professional web developer and digital solutions architect.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Me</h3>
+                    <p>@huncho_vlade on all platforms</p>
+                    <p>Building amazing digital experiences.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Grant Redeemer (@huncho_vlade). All rights reserved. | Designed & Built with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
